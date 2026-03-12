@@ -1,0 +1,6 @@
+f=open("xyz.txt","r")
+text=f.readline()
+text2=f.readline()
+print(text)
+print(text2)
+f.close()
